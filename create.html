@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Recipe | Recipe Organizer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/parse/dist/parse.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body onload="protectCreatePage()">
+    <header class="topbar">
+        <h1>Recipe Organizer</h1>
+        <nav>
+            <button onclick="window.location='search.html'">Search</button>
+            <button onclick="window.location='favorites.html'">Favorites</button>
+            <button onclick="window.location='created.html'">Created Recipes</button>
+            <button onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="form-card">
+            <p class="eyebrow">Create Recipe</p>
+            <h2>Publish your own recipe</h2>
+
+            <input id="createdTitle" placeholder="Recipe Name">
+            <input id="createdImageURL" placeholder="Image URL">
+            <textarea id="createdDescription" placeholder="Short description"></textarea>
+            <textarea id="createdIngredients" placeholder="Ingredients"></textarea>
+            <textarea id="createdInstructions" placeholder="Instructions"></textarea>
+
+            <button onclick="createRecipe()" class="button primary">Publish Recipe</button>
+        </section>
+    </main>
+</body>
+</html>

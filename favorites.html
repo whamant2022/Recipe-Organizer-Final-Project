@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorites | Recipe Organizer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/parse/dist/parse.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body onload="loadFavorites()">
+    <header class="topbar">
+        <h1>Recipe Organizer</h1>
+        <nav>
+            <button onclick="window.location='search.html'">Search</button>
+            <button onclick="window.location='create.html'">Create Recipe</button>
+            <button onclick="window.location='created.html'">Created Recipes</button>
+            <button onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <main class="page">
+        <h2 class="section-title">Your Favorites</h2>
+        <div id="favorites" class="recipe-grid"></div>
+    </main>
+</body>
+</html>

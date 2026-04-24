@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Recipe Organizer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/parse/dist/parse.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main class="auth-container">
+        <section class="auth-card">
+            <h2>Welcome Back</h2>
+            <p>Login to save favorites and create your own recipes.</p>
+
+            <input id="username" placeholder="Username">
+            <input id="password" type="password" placeholder="Password">
+
+            <button onclick="login()" class="button primary">Login</button>
+            <button onclick="continueAsGuest()" class="button secondary">Continue as Guest</button>
+
+            <p class="small-text">Need an account? <a href="signup.html">Create Account</a></p>
+        </section>
+    </main>
+</body>
+</html>

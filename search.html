@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search | Recipe Organizer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/parse/dist/parse.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body onload="setupSearchPage()">
+    <header class="topbar">
+        <h1>Recipe Organizer</h1>
+        <nav>
+            <button onclick="window.location='search.html'">Search</button>
+            <button id="favoritesNav" onclick="window.location='favorites.html'">Favorites</button>
+            <button id="createNav" onclick="window.location='create.html'">Create Recipe</button>
+            <button id="createdNav" onclick="window.location='created.html'">Created Recipes</button>
+            <button onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="search-panel">
+            <p class="eyebrow">Search Recipes</p>
+            <h2>What would you like to cook?</h2>
+            <p id="guestMessage" class="notice hidden">Guest mode: you can search recipes, but you cannot favorite or create recipes.</p>
+
+            <div class="search-row">
+                <input id="query" placeholder="Search chicken, pasta, cake...">
+                <button onclick="search()" class="button primary">Search</button>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Results</h2>
+            <div id="results" class="recipe-grid"></div>
+        </section>
+    </main>
+</body>
+</html>
